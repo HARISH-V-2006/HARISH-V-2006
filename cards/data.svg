@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="406" height="102" viewBox="0 0 406 102" role="img"><title>Databases</title>
+<style>
+.enter{animation:enter 680ms cubic-bezier(.2,.7,.3,1) both;animation-delay:var(--delay,0ms)}
+.grow{transform-origin:left center;transform-box:fill-box;animation:grow 920ms cubic-bezier(.2,.7,.3,1) both;animation-delay:200ms}
+@keyframes enter{from{opacity:.45;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes grow{from{transform:scaleX(.02)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.enter,.grow{animation:none!important}}
+</style>
+<rect x="1" y="1" width="404" height="100" rx="12" fill="#fbf3e1" stroke="#ded6cd"/><rect x="15" y="16" width="3" height="67" rx="2" fill="#77581e" stroke="none"/><g class="enter" style="--delay:170ms"><text x="27" y="32" fill="#77581e" font-family="Georgia,serif" font-size="21" font-weight="700" >Databases</text><text x="27" y="55" fill="#24324a" font-family="system-ui, sans-serif" font-size="13" font-weight="500" >MySQL · PostgreSQL · Prisma</text><text x="27" y="75" fill="#24324a" font-family="system-ui, sans-serif" font-size="13" font-weight="500" >Stored procedures · Query optimization</text></g></svg>

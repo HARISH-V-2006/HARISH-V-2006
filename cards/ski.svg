@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="406" height="156" viewBox="0 0 406 156" role="img"><title>SKI</title>
+<style>
+.enter{animation:enter 680ms cubic-bezier(.2,.7,.3,1) both;animation-delay:var(--delay,0ms)}
+.grow{transform-origin:left center;transform-box:fill-box;animation:grow 920ms cubic-bezier(.2,.7,.3,1) both;animation-delay:200ms}
+@keyframes enter{from{opacity:.45;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes grow{from{transform:scaleX(.02)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.enter,.grow{animation:none!important}}
+</style>
+<rect x="1" y="1" width="404" height="154" rx="14" fill="#fcf8ef" stroke="#ddd0bc"/><g class="enter" style="--delay:315ms"><text x="19" y="35" fill="#24324a" font-family="Georgia,serif" font-size="25" font-weight="700" >SKI</text><text x="20" y="57" fill="#4c5a70" font-family="system-ui, sans-serif" font-size="13" font-weight="500" >Manufacturing marketplace</text><text x="20" y="96" fill="#77581e" font-family="system-ui, sans-serif" font-size="29" font-weight="700" >42 passed · 5 skipped</text><text x="21" y="119" fill="#4c5a70" font-family="system-ui, sans-serif" font-size="12" font-weight="500" >Recorded local workflow tests</text></g><rect x="20" y="133" width="364" height="7" rx="3" fill="#e7ded0" stroke="none"/><g class="grow"><rect x="20" y="133" width="325.27659574468083" height="7" rx="3" fill="#77581e" stroke="none"/></g></svg>

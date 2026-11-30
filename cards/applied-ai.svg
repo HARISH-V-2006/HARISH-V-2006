@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266" height="98" viewBox="0 0 266 98" role="img"><title>Applied AI</title>
+<style>
+.enter{animation:enter 680ms cubic-bezier(.2,.7,.3,1) both;animation-delay:var(--delay,0ms)}
+.grow{transform-origin:left center;transform-box:fill-box;animation:grow 920ms cubic-bezier(.2,.7,.3,1) both;animation-delay:200ms}
+@keyframes enter{from{opacity:.45;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes grow{from{transform:scaleX(.02)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.enter,.grow{animation:none!important}}
+</style>
+<rect x="1" y="1" width="264" height="96" rx="12" fill="#f6eaf0" stroke="#d5cddd"/><rect x="17" y="19" width="4" height="58" rx="2" fill="#864763" stroke="none"/><g class="enter" style="--delay:245ms"><text x="31" y="41" fill="#864763" font-family="Georgia,serif" font-size="26" font-weight="700" >Applied AI</text><text x="32" y="68" fill="#24324a" font-family="system-ui, sans-serif" font-size="13" font-weight="600" >Model APIs and automation</text><path d="M226 27h16v16m0-16-16 16" fill="none" stroke="#864763" stroke-width="2"/></g></svg>
