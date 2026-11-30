@@ -1,18 +1,34 @@
 # KnowledgeOS
 
-KnowledgeOS is a document question-answering prototype for teams. A user can upload a document to a workspace, ask a question, and open the cited passage from the answer. The project is co-developed. I work across the React frontend, Express API, MySQL, and deployment.
+[Back to profile](../README.md)
 
-## How a question is answered
+**Permission-aware document Q&A · Co-developed prototype**
 
-1. An ingestion worker extracts and chunks text from PDF, Markdown, and plain-text files.
-2. The API retrieves passages from documents the current user is allowed to read within the selected workspace.
-3. It ranks the passages and uses an evidence threshold to decide whether to answer or say it has too little evidence.
-4. The UI streams the response and displays the source passages as citations.
+KnowledgeOS lets a workspace member upload documents, ask a question, and open the cited passages behind the answer. I contribute across the React client, Express API, MySQL, and deployment. The frontend repository is under my account. My co-developer owns the separate backend repository.
 
-The application checks access before selecting context for an answer. That design also needs to account for access changes after a conversation has been saved.
+## Where access is checked
 
-## What we tested
+An ingestion worker extracts and chunks text from PDF, Markdown, and plain-text files. At query time, the API uses the active workspace and document permissions to restrict which passages are eligible for retrieval. It ranks the eligible passages, then applies an evidence threshold. The answer streams to the UI with citations when there is enough evidence.
 
-A recorded offline evaluation on a fictional corpus used 40 questions. It reported an **88.5% retrieval hit rate** and **zero unauthorized retrievals in that run**. Human review of answer correctness and citation accuracy remains open. The offline run used local embeddings and extractive answers. A full hosted walkthrough and an external-provider evaluation are separate milestones.
+```mermaid
+flowchart TD
+    Q["Question in a workspace"] --> A["Filter by document access"]
+    A --> R["Rank eligible passages"]
+    R --> E{"Enough evidence?"}
+    E -->|Yes| C["Stream answer and citations"]
+    E -->|No| N["Say evidence is insufficient"]
+```
 
-**Stack** · React, TypeScript, Vite, Node.js, Express, MySQL
+A saved conversation brings a second access question. If permissions change, access to a previously cited source needs to be checked again when serving conversation history or source content.
+
+## What the evaluation shows
+
+| Measure | Recorded offline result |
+| --- | --- |
+| Evaluation set | 40 questions on a fictional corpus |
+| Retrieval hit rate | 88.5% |
+| Unauthorized retrievals | 0 in this run |
+
+The baseline used local embeddings and extractive answers. Human review of answer correctness and citation accuracy is still open. The hosted workflow and external model provider require separate checks.
+
+**Stack** · React, TypeScript, Vite, Express, MySQL
