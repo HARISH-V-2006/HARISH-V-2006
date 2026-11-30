@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="282" height="113" viewBox="0 0 282 113" role="img" aria-labelledby="title">
+<title id="title">EXPERIENCE — Ship with a team</title>
+<style>
+.card {animation:rise 660ms ease-out both;animation-delay:270ms}
+@keyframes rise {from{opacity:.50;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.card{animation:none!important}}
+</style>
+<g class="card">
+<rect x="1" y="1" width="280" height="111" rx="12" fill="#f4c14c"/>
+<g fill="#252119">
+<text x="17" y="28" font-family="monospace" font-size="12" letter-spacing="1.3">EXPERIENCE</text>
+<text x="17" y="67" font-family="'Georgia','DejaVu Serif',serif" font-size="24" font-style="italic">Ship with a team</text>
+<text x="17" y="93" font-family="system-ui,sans-serif" font-size="12">Meark Enterprise · BeonJobs</text>
+</g>
+<path d="M250 20h13v13m0-13-13 13" fill="none" stroke="#252119" stroke-width="1.6"/>
+</g>
+</svg>

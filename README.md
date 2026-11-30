@@ -1,14 +1,11 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/hero-dark.svg">
-  <img src="./cards/hero-light.svg" width="830" alt="Harish V. Full-stack development and applied AI. B.Tech Information Technology at SKCET, Coimbatore, India.">
-</picture>
+<img src="./cards/hero-ascii.svg" width="880" alt="Harish V. with an ASCII portrait. Full-stack development and applied AI. B.Tech Information Technology at SKCET, Coimbatore, India.">
 
 [LinkedIn](https://www.linkedin.com/in/harish-v-11nov2006/) · [SKI hosted preview](https://ski-project-rouge.vercel.app/) · [Windows Automation](./projects/windows-automation.md)
 
 <p>
-<a href="#selected-work"><img src="./cards/projects.svg" width="266" alt="Projects: KnowledgeOS and SKI"></a>
-<a href="./projects/ai-tooling.md"><img src="./cards/applied-ai.svg" width="266" alt="Applied AI: model APIs and automation"></a>
-<a href="#internship"><img src="./cards/experience.svg" width="266" alt="Experience: Meark Enterprise, BeonJobs"></a>
+<a href="#selected-work"><img src="./cards/tile-projects.svg" width="276" alt="Projects. Build and verify. KnowledgeOS and SKI."></a>
+<a href="./projects/ai-tooling.md"><img src="./cards/tile-ai.svg" width="276" alt="Applied AI. Test and automate. Model APIs and Windows workflows."></a>
+<a href="#internship"><img src="./cards/tile-experience.svg" width="276" alt="Experience. Ship with a team. Meark Enterprise and BeonJobs."></a>
 </p>
 
 ## Selected work

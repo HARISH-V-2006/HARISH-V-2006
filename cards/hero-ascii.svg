@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="326" viewBox="0 0 880 326" role="img" aria-labelledby="title description">
+<title id="title">Harish V. — full-stack development and applied AI</title>
+<desc id="description">An ASCII portrait of Harish V. appears line by line. B.Tech Information Technology at SKCET, Coimbatore, India.</desc>
+<style>
+.scan {animation:ink-in 520ms ease-out both;animation-delay:var(--delay)}
+@keyframes ink-in {0%{opacity:.07} 100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.scan{animation:none!important}}
+</style>
+<rect x="1" y="1" width="878" height="324" rx="15" fill="#f8f5ed" stroke="#ded2bf"/>
+<path d="M39 54v-11h11v11z" fill="#2d4ed3"/>
+<text x="59" y="54" fill="#58564e" font-family="monospace" font-size="13" letter-spacing="1.12">FULL-STACK DEVELOPMENT · APPLIED AI</text>
+<g fill="#211f1a" font-family="'Georgia','DejaVu Serif',serif">
+<text x="37" y="139" font-size="81" letter-spacing="-4">Harish</text>
+<text x="41" y="221" font-size="89" letter-spacing="-5" font-style="italic">V.</text>
+</g>
+<path d="M42 246H503" stroke="#d6cab8"/>
+<g fill="#29271f" font-family="system-ui,sans-serif">
+<text x="43" y="274" font-size="16">B.Tech Information Technology · SKCET</text>
+<text x="43" y="299" fill="#4e493f" font-size="13">Coimbatore, India</text>
+</g>
+<g fill="#2d2a25" font-family="'DejaVu Sans Mono',monospace" font-size="6.4"><text class="scan" style="--delay:132ms" x="555" y="34.76" xml:space="preserve">                                =       +*%%%#**+===</text>
+<text class="scan" style="--delay:148ms" x="555" y="39.64" xml:space="preserve">                         +##%%@%#*##%@@@@@%##%@@@%@@@#</text>
+<text class="scan" style="--delay:164ms" x="555" y="44.52" xml:space="preserve">                   +*+*%#%@%%#*##%%%%%@%#%@%##*#*#%#%@@@#</text>
+<text class="scan" style="--delay:180ms" x="555" y="49.40" xml:space="preserve">                  #%#*##*#%%**##%@%**+++*%#**##%##%##**%@@+</text>
+<text class="scan" style="--delay:196ms" x="555" y="54.28" xml:space="preserve">                 +%##*+**%%*####%#*#%@@%#%###%####%**#*#%@@@%=</text>
+<text class="scan" style="--delay:212ms" x="555" y="59.16" xml:space="preserve">             =#-+**%@+*#%@##+*#%#+##*%@%**#%@%#%%%#%@%%%####@@@%+</text>
+<text class="scan" style="--delay:228ms" x="555" y="64.04" xml:space="preserve">          *=*%##*+%@+**%%@%++#%#+*+*%%#**##%######%@@@@%%%%%%%%@@+</text>
+<text class="scan" style="--delay:244ms" x="555" y="68.92" xml:space="preserve">         *=%@*=+*@@+#**#%@#%@%%##%@@**#%%#*#%%@@%@@%%%##%@%%##%%@@%+</text>
+<text class="scan" style="--delay:260ms" x="555" y="73.80" xml:space="preserve">        **#@**%%%@##+*#@@@%@@@%%@@%#%@%@##%@#***##*#######%%@@%%#%@@@#</text>
+<text class="scan" style="--delay:276ms" x="555" y="78.68" xml:space="preserve">       %%*+#+@%*%%@#%@@@%%@@##*#%#%%%%%#%@%%##%%####*##*###%%@@@%#%#%@@</text>
+<text class="scan" style="--delay:292ms" x="555" y="83.56" xml:space="preserve">      +%#%#*%%+#%@@%%%#*%%%%@%##%%#%@%@%#####%%%%%%%#%%%####**#%%%%#*%@@</text>
+<text class="scan" style="--delay:308ms" x="555" y="88.44" xml:space="preserve">      =#+*%@%*%%%@**++**#*#%@@@@@%%@@@%@%*+**###%%%%%@@@@@%##%####%@%%%#</text>
+<text class="scan" style="--delay:324ms" x="555" y="93.32" xml:space="preserve">     *+*####%%@%%*%%#%%**##*#%@@%###*###%#%%##%@@@@@@@%@#%##%@@%%%%@@%%@=</text>
+<text class="scan" style="--delay:340ms" x="555" y="98.20" xml:space="preserve">     %#*##%%%@@%##@%#%%%@@#+*%%@%%%#######%@@@@%######%###%@%%%@@@%@@@@@@</text>
+<text class="scan" style="--delay:356ms" x="555" y="103.08" xml:space="preserve">      *%#%%@@@%##%%%@@@%@@*===*%*#%####%%@@@%###%%%%@@@@@@%%#%%%%%%%@%%%@-</text>
+<text class="scan" style="--delay:372ms" x="555" y="107.96" xml:space="preserve">     *##@@@@@@@@@@@@@%%@%%*+==+**+*+++++**####%%%@@@@%%%%%%%%%%%#%%%@%%%@@</text>
+<text class="scan" style="--delay:388ms" x="555" y="112.84" xml:space="preserve">      *%*%@%%@@@@@@@@##%#*+==-+-+=+*===--=-====++***#%%@@%%@@@@%%%##@@@@@@+</text>
+<text class="scan" style="--delay:404ms" x="555" y="117.72" xml:space="preserve">       %@*+%%**+*#%####*=-:.::=:-*+===-:::::::---==+++*##%@@@@%%%%%%%@@@@@#</text>
+<text class="scan" style="--delay:420ms" x="555" y="122.60" xml:space="preserve">        +###+##**#**%@#=:.:::.:==+=-::::::-::::-------==+*#%%%@@%%%%%%%@@@#</text>
+<text class="scan" style="--delay:436ms" x="555" y="127.48" xml:space="preserve">         ****%%@%%#@@@+::::::.::--:::..:::::::::-:-:::::--=+*###@@%%%%%%@@</text>
+<text class="scan" style="--delay:452ms" x="555" y="132.36" xml:space="preserve">         #*%%%%%@%@@%+:.:::::.......:.::::::::::::-----:::-=+==*@@@@@%%@@%</text>
+<text class="scan" style="--delay:468ms" x="555" y="137.24" xml:space="preserve">         %%%%%%%@@@*:.................:::::::::::::-:------==-=+%@@%@@%@@</text>
+<text class="scan" style="--delay:484ms" x="555" y="142.12" xml:space="preserve">         %@%#@%%@@+..:....-=-:...   ......:::::::::::::--------=%@@@%@@@%</text>
+<text class="scan" style="--delay:500ms" x="555" y="147.00" xml:space="preserve">         #@@%@@%@#:..:..-+**++##+=:.   ......:......::::::-----=@@@@@@@@</text>
+<text class="scan" style="--delay:516ms" x="555" y="151.88" xml:space="preserve">          %@@%##%%:..  :----+*#%@@@@%*--:.:.:............::::--=@@@@%@@</text>
+<text class="scan" style="--delay:532ms" x="555" y="156.76" xml:space="preserve">          ..=@%++##=##*--:::....::+#%%%*=::::::::-=+******+**---%@@%@#</text>
+<text class="scan" style="--delay:548ms" x="555" y="161.64" xml:space="preserve">         =+. +#@@+-=#%*....---=--=::::-++---::-*#%@@@@@@@@@%@%--%@@@%</text>
+<text class="scan" style="--delay:564ms" x="555" y="166.52" xml:space="preserve">        :+.   :@%. . .::-=*=.#%%*:*#+--:=#=++#*--==----::-=+=#=-@@@@</text>
+<text class="scan" style="--delay:580ms" x="555" y="171.40" xml:space="preserve">        -:  ..:@- ......:-=-.=##-.=**==:-::-=#=-++==+=-=-:::-=-*@@@+</text>
+<text class="scan" style="--delay:596ms" x="555" y="176.28" xml:space="preserve">       .:..-+:-#...........:----=++====-*-:::*==**:#*%*:##-:=@+ #@*</text>
+<text class="scan" style="--delay:612ms" x="555" y="181.16" xml:space="preserve">       .:=--: -*..........:::::--:----:+=. .:#=-====**:.*%*-*%= *%*</text>
+<text class="scan" style="--delay:628ms" x="555" y="186.04" xml:space="preserve">       .:=+.  --.:..........:::::::::.--....:++=----==+++=--+- :-:+</text>
+<text class="scan" style="--delay:644ms" x="555" y="190.92" xml:space="preserve">       .=:.=+.:-::..........:.....:::--::::::--==:::::::::--=. %:=+</text>
+<text class="scan" style="--delay:660ms" x="555" y="195.80" xml:space="preserve">       .-+..-.:-:::............:::::. ......::---::::::::::--.+#:=:</text>
+<text class="scan" style="--delay:676ms" x="555" y="200.68" xml:space="preserve">        .--. --::::::.........:---:..... .....::--:..::.::::::*=--</text>
+<text class="scan" style="--delay:692ms" x="555" y="205.56" xml:space="preserve">        ..::-=:-::-:::....::::--:...-=--:....-=--=:.::..::::-=+==.</text>
+<text class="scan" style="--delay:708ms" x="555" y="210.44" xml:space="preserve">         ..:. .-::::::::::::::...:-----==--=+**=---:::..:::::=+==</text>
+<text class="scan" style="--delay:724ms" x="555" y="215.32" xml:space="preserve">              .-:::::::::::.:--=======+*#-+**#+=-::--:-:::::-*=*-</text>
+<text class="scan" style="--delay:740ms" x="555" y="220.20" xml:space="preserve">               ::..::::::::-**=::-::-::::----===+*-:--------+===-</text>
+<text class="scan" style="--delay:756ms" x="555" y="225.08" xml:space="preserve">               .::..:::::::##+*%#++++++==++++==--+%+-------=+=-=-</text>
+<text class="scan" style="--delay:772ms" x="555" y="229.96" xml:space="preserve">                :::::::::::+=---=--:::::-:-++**%%++%*-----=+  ..</text>
+<text class="scan" style="--delay:788ms" x="555" y="234.84" xml:space="preserve">                 ::::::::-:::.....::::::....-==+++++=-----+:</text>
+<text class="scan" style="--delay:804ms" x="555" y="239.72" xml:space="preserve">                 .-:::::::::::::::.::=======--::::-------=-</text>
+<text class="scan" style="--delay:820ms" x="555" y="244.60" xml:space="preserve">                  :--:::::::::::::::--=+++=-------------=-</text>
+<text class="scan" style="--delay:836ms" x="555" y="249.48" xml:space="preserve">                 .::---:::-:::...::....::::::---------=+-</text>
+<text class="scan" style="--delay:852ms" x="555" y="254.36" xml:space="preserve">                 .:::-==--::::....:::::::::---------=+=.</text>
+<text class="scan" style="--delay:868ms" x="555" y="259.24" xml:space="preserve">                 .:::.:-++=----:::::::-------::----==:</text>
+<text class="scan" style="--delay:884ms" x="555" y="264.12" xml:space="preserve">                .:..::..:-=++==---:--==-------======:</text>
+<text class="scan" style="--delay:900ms" x="555" y="269.00" xml:space="preserve">              .*#..:.:..::::-=+++====+=-----==+++=-=.</text>
+<text class="scan" style="--delay:916ms" x="555" y="273.88" xml:space="preserve">             =*@# .:.:.::::::::-=+++++++++++++=----=.</text>
+<text class="scan" style="--delay:932ms" x="555" y="278.76" xml:space="preserve">            :+%@-.:::::.::..:...::---==++====------=-</text>
+<text class="scan" style="--delay:948ms" x="555" y="283.64" xml:space="preserve">            .@@%:.::::::::.........:::::-:----------*</text>
+<text class="scan" style="--delay:964ms" x="555" y="288.52" xml:space="preserve">             *@%-:::::...:::::::::.....:-----::::::=%</text>
+<text class="scan" style="--delay:980ms" x="555" y="293.40" xml:space="preserve">              .#+:::::::.:::::::::::::------:::::::%*</text>
+<text class="scan" style="--delay:996ms" x="555" y="298.28" xml:space="preserve">                ==-::::::::::::::::--==----::-----*%</text></g>
+</svg>
